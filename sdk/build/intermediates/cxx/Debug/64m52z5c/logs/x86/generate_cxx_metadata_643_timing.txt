@@ -1,0 +1,16 @@
+# C/C++ build system timings
+generate_cxx_metadata
+  execute-generate-process
+    [gap of 12ms]
+    exec-configure 4036ms
+    [gap of 170ms]
+  execute-generate-process completed in 4218ms
+  remove-unexpected-so-files 17ms
+  [gap of 57ms]
+generate_cxx_metadata completed in 4352ms
+
+# C/C++ build system timings
+generate_cxx_metadata
+  create-invalidation-state 16ms
+generate_cxx_metadata completed in 22ms
+

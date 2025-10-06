@@ -1,6 +1,23 @@
-cmake_minimum_required(VERSION 3.6)
+cmake_minimum_required(VERSION 3.18.1)
 
-project(opencv_jni_shared)
+# Set the project name
+project("opencv-native")
 
-# dummy target to bring libc++_shared.so into packages
-add_library(opencv_jni_shared STATIC dummy.cpp)
+# Create the library
+add_library(
+        opencv-native
+        SHARED
+        native-lib.cpp
+)
+
+# Find the log library
+find_library(
+        log-lib
+        log
+)
+
+# Link libraries
+target_link_libraries(
+        opencv-native
+        ${log-lib}
+)
